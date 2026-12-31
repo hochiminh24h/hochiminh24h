@@ -6,7 +6,14 @@
 
 🌐 공식 홈페이지: **https://hochiminh24.com**
 
-## 주요 가이드
+## 최신 대표 가이드 (2026-12-31 기준)
+
+- [호치민 오로라 가라오케(AURORA 71) 가이드](https://hochiminh24.com/posts/aurora-karaoke.html) — 1군 레티홍감 71번지·룸·주대·VAT·팁 총정리
+- [호치민 1군 저녁·야경·루프탑 동선 총정리](https://hochiminh24.com/posts/tips-district1-evening-course.html) — 호티끼 야시장·수상버스·계산서·심야 귀가 팁
+- [호치민 응안하 이발소(Galaxy Sài Gòn) 소개·방문 후기·Q&A](https://hcmc24h.blogspot.com/2026/12/galaxy-sai-gon-q-2-4-90-5060-20.html) — 호치민 24시 블로그 18편
+- [호치민 밤문화·가라오케(KTV·한가라) & 이발소 총정리 2026](https://hcmcnight24.blogspot.com/2026/12/ktv-1-2026.html) — 호치민 나이트 가이드 블로그 11편
+
+## 주요 가이드 (전체 59편)
 
 - [전체 가이드 목록](https://hochiminh24.com/guides.html)
 - [가라오케 가이드](https://hochiminh24.com/category/karaoke.html)
@@ -17,8 +24,8 @@
 
 ## 운영 채널
 
-- 홈페이지: https://hochiminh24.com
-- 블로그 1: https://hcmc24h.blogspot.com
-- 블로그 2: https://hcmcnight24.blogspot.com
+- 홈페이지: https://hochiminh24.com (총 59편)
+- 블로그 1: https://hcmc24h.blogspot.com — 호치민 24시 (18편)
+- 블로그 2: https://hcmcnight24.blogspot.com — 호치민 나이트 가이드 (11편)
 
 > 호치민 24시는 호치민시 여행 정보를 소개하는 독립 여행 가이드입니다. 방문 전 영업시간·가격은 변동될 수 있으니 확인 후 이용하세요.

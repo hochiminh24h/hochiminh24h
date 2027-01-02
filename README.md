@@ -6,8 +6,14 @@
 
 🌐 공식 홈페이지: **https://hochiminh24.com**
 
-## 최신 대표 가이드 (2027-01-01 기준)
+## 최신 대표 가이드 (2027-01-02 기준)
 
+- [호치민 가라오케 주대·VAT·팁 계산서 체크법 2027](https://hochiminh24.com/posts/karaoke-bill-vat-tip-guide.html) — 65편 · 예상 밖 추가금 막는 10가지 확인 순서
+- [호치민 미우미우 스파 가격·지점·예약 총정리](https://hochiminh24.com/posts/miu-miu-spa.html) — 64편 · 1·2·4·5호점 차이·노팁 평가제
+- [호치민 풀문 이발소 2호점 가격·총액](https://hochiminh24.com/posts/fullmoon-2-barber.html) — 63편 · 132 깔멧·90/110분·듀얼 케어
+- [호치민 137 마사지(Quỳnh Như 137) 가격·팁·개인실](https://hochiminh24.com/posts/massage-137-quynh-nhu.html) — 62편 · 147-149 함응이 초록 간판
+- [호치민 쇼핑 리스트·기념품 완벽 가이드](https://hcmc24h.blogspot.com/2027/01/711-vat-2027.html) — 호치민 24시 블로그 22편 · 롯데마트·벤탄시장·VAT 환급
+- [호치민 퍼블릭 가라오케(PUBLIC KTV) 완전 정리](https://hcmcnight24.blogspot.com/2027/01/public-ktv-7-446-448-vat-2027.html) — 호치민 나이트 가이드 블로그 15편 · 세트 주대·골든타임·VAT
 - [호치민 한가라 vs 로컬가라 비교 총정리](https://hochiminh24.com/posts/karaoke-korean-vs-local-guide.html) — 세트제·시간제 주대·언어·팁·계산서 체크 2027
 - [호치민 템플리프 스파 가격·지점·팁 포함 총정리](https://hochiminh24.com/posts/temple-leaf-spa.html) — 하이바쯩·타이반룽 구분·예약 팁
 - [호치민 레탄톤 일본인거리 밤문화 완전 가이드](https://hcmc24h.blogspot.com/2027/01/15b8a-2027.html) — 호치민 24시 블로그 20편 · 15B·8A 골목 동선·이자카야·계산 구조
@@ -17,7 +23,7 @@
 - [호치민 응안하 이발소(Galaxy Sài Gòn) 소개·방문 후기·Q&A](https://hcmc24h.blogspot.com/2026/12/galaxy-sai-gon-q-2-4-90-5060-20.html) — 호치민 24시 블로그 18편
 - [호치민 밤문화·가라오케(KTV·한가라) & 이발소 총정리 2026](https://hcmcnight24.blogspot.com/2026/12/ktv-1-2026.html) — 호치민 나이트 가이드 블로그 11편
 
-## 주요 가이드 (전체 61편)
+## 주요 가이드 (전체 65편)
 
 - [전체 가이드 목록](https://hochiminh24.com/guides.html)
 - [가라오케 가이드](https://hochiminh24.com/category/karaoke.html)
@@ -28,8 +34,8 @@
 
 ## 운영 채널
 
-- 홈페이지: https://hochiminh24.com (총 61편)
-- 블로그 1: https://hcmc24h.blogspot.com — 호치민 24시 (20편)
-- 블로그 2: https://hcmcnight24.blogspot.com — 호치민 나이트 가이드 (13편)
+- 홈페이지: https://hochiminh24.com (총 65편)
+- 블로그 1: https://hcmc24h.blogspot.com — 호치민 24시 (22편)
+- 블로그 2: https://hcmcnight24.blogspot.com — 호치민 나이트 가이드 (15편)
 
 > 호치민 24시는 호치민시 여행 정보를 소개하는 독립 여행 가이드입니다. 방문 전 영업시간·가격은 변동될 수 있으니 확인 후 이용하세요.
